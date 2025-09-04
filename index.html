@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">My Portfolio</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-btn" onclick="toggleMenu()">☰</div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h3>Hello, I'm</h3>
+      <h1>Shailesh</h1>
+      <h2>Software Developer</h2>
+      <a href="#contact" class="btn">Hire Me</a>
+      <a href="#projects" class="btn secondary">My Work</a>
+    </div>
+    <div class="hero-img">
+      <img src="Profile.jpg" alt="Profile">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a passionate developer skilled in building responsive websites and web applications. 
+      I love working on creative projects and exploring new technologies.
+    </p>
+    <div class="about-stats">
+      <div><h3>2</h3><p>Projects</p></div>
+      <div><h3>95%</h3><p>Happy Clients</p></div>
+      <div><h3></h3><p>Fresher</p></div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-list">
+      <div class="project-card">🌐 Website Development</div>
+      <div class="project-card">💻 Face Recognition System</div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: shaileshsomvanshi953@gmail.com</p>
+    <p>Phone: +91 9356498600</p>
+  </section>
+
+  <footer>
+    <p>© 2025 My Portfolio | Built with ❤</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
